@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.87.3",
+    "axios": "^1.13.2",
+    "oauth": "^0.10.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2"
+  }
+}
